@@ -1,2 +1,2 @@
-# tugas-harian-mvvm
-Aplikasi Tugas Harian Jetpack Compose dengan MVVM, StateFlow, dan UDF - Pertemuan 9
+# repo aplikasi pencatatan tugas kuliah
+Room, Entity, DAO, Database, CRUD, Repository, dan DataStore. Studi kasus CatatanKuliah
